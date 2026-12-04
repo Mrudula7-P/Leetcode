@@ -44,4 +44,12 @@
 |  |
 | ------- |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrudula7-P/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mrudula7-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mrudula7-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
