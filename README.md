@@ -36,6 +36,7 @@
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Mrudula7-P/Leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -51,5 +52,10 @@
 ## String
 |  |
 | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrudula7-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
