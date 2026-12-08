@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mrudula7-P/Leetcode/tree/master/0001-two-sum) |
+| [2256-minimum-average-difference](https://github.com/Mrudula7-P/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3934-smallest-unique-subarray](https://github.com/Mrudula7-P/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrudula7-P/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
@@ -61,4 +62,8 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Mrudula7-P/Leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
