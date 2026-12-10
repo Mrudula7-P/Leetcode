@@ -1,10 +1,11 @@
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
-        map = {}
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        mp = {}
         for i in range(len(nums)):
             need = target - nums[i]
-            if need in map:
-                return [map[need],i]
-            map[nums[i]] = i
-        return []
-        
+            if need in mp:
+                return [mp[need], i]
+            mp[nums[i]] = i
+
+
+        return -1
