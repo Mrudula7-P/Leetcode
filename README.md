@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mrudula7-P/Leetcode/tree/master/0001-two-sum) |
+| [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mrudula7-P/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Mrudula7-P/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3934-smallest-unique-subarray](https://github.com/Mrudula7-P/Leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -33,6 +34,7 @@
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
 | [3360-stone-removal-game](https://github.com/Mrudula7-P/Leetcode/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
@@ -72,4 +74,24 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Mrudula7-P/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
