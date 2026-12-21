@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mrudula7-P/Leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Mrudula7-P/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mrudula7-P/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Mrudula7-P/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -62,6 +63,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Mrudula7-P/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Mrudula7-P/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Mrudula7-P/Leetcode/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Mrudula7-P/Leetcode/tree/master/1903-largest-odd-number-in-string) |
@@ -101,4 +103,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Mrudula7-P/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
