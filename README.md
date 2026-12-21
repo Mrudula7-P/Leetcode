@@ -35,6 +35,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
+| [1903-largest-odd-number-in-string](https://github.com/Mrudula7-P/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3360-stone-removal-game](https://github.com/Mrudula7-P/Leetcode/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
@@ -49,6 +50,7 @@
 ## Greedy
 |  |
 | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/Mrudula7-P/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrudula7-P/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrudula7-P/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Two Pointers
@@ -62,6 +64,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/Mrudula7-P/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Mrudula7-P/Leetcode/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/Mrudula7-P/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrudula7-P/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrudula7-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
