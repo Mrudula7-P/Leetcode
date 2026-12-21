@@ -54,11 +54,13 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Mrudula7-P/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Mrudula7-P/Leetcode/tree/master/0344-reverse-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrudula7-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Mrudula7-P/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Mrudula7-P/Leetcode/tree/master/0344-reverse-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrudula7-P/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
