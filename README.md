@@ -16,6 +16,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Mrudula7-P/Leetcode/tree/master/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/Mrudula7-P/Leetcode/tree/master/0205-isomorphic-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/Mrudula7-P/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -54,6 +55,7 @@
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/Mrudula7-P/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrudula7-P/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrudula7-P/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Two Pointers
 |  |
@@ -70,6 +72,7 @@
 | [0344-reverse-string](https://github.com/Mrudula7-P/Leetcode/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Mrudula7-P/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrudula7-P/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrudula7-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -109,4 +112,12 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Mrudula7-P/Leetcode/tree/master/0014-longest-common-prefix) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
