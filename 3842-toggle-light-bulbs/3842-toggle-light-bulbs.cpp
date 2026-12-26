@@ -1,24 +1,22 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        unordered_map<int, int> mp;
+        vector<int> arr(101, 0);
+        vector<int> ans;
         for(int bulb : bulbs)
         {
-            if(mp.find(bulb) == mp.end())
+            if(arr[bulb] == 0)
             {
-                mp[bulb] = 1;
+                arr[bulb] = 1;
             }
-            else
-            {
-                mp.erase(bulb);
-            }
+            else arr[bulb] = 0;
         }
-        vector<int> arr;
-        for(auto p : mp)
+        
+        for(int i = 1; i <= 100; i++)
         {
-            arr.push_back(p.first);
+            if(arr[i] == 1) ans.push_back(i);
         }
-        sort(arr.begin(), arr.end());
-        return arr;
+
+        return ans;
     }
 };
