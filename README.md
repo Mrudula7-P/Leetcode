@@ -9,6 +9,7 @@
 | [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mrudula7-P/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Mrudula7-P/Leetcode/tree/master/2256-minimum-average-difference) |
+| [3842-toggle-light-bulbs](https://github.com/Mrudula7-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Mrudula7-P/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrudula7-P/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
@@ -19,6 +20,7 @@
 | [0242-valid-anagram](https://github.com/Mrudula7-P/Leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/Mrudula7-P/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Mrudula7-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Mrudula7-P/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -47,6 +49,7 @@
 | ------- |
 | [3360-stone-removal-game](https://github.com/Mrudula7-P/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Mrudula7-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -123,6 +126,7 @@
 | [0242-valid-anagram](https://github.com/Mrudula7-P/Leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/Mrudula7-P/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Mrudula7-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
