@@ -3,11 +3,10 @@ class Solution:
         if timer == 0:
             return "Green"
         
-        elif timer == 30:
+        if timer == 30:
             return "Orange"
         
-        elif 30 < timer <= 90:
+        if 30 < timer <= 90:
             return "Red"
         
-        else:
-            return "Invalid"
+        return "Invalid"
