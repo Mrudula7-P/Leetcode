@@ -44,12 +44,14 @@
 | [0204-count-primes](https://github.com/Mrudula7-P/Leetcode/tree/master/0204-count-primes) |
 | [1903-largest-odd-number-in-string](https://github.com/Mrudula7-P/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3360-stone-removal-game](https://github.com/Mrudula7-P/Leetcode/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Mrudula7-P/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Mrudula7-P/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Mrudula7-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Mrudula7-P/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -83,6 +85,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrudula7-P/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrudula7-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrudula7-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Mrudula7-P/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
